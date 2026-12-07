@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOMOYO · Japanese Milk Tea & Desserts</title>
+<link rel="icon" href="images/momoyo_logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brandlink" href="#hero" aria-label="MOMOYO home">
+   <img src="images/momoyo_logo.jpg" data-logo alt="MOMOYO Logo">
+   <span class="brand" data-brand>MOMOYO</span>
+  </a>
+  <nav class="links" id="links" aria-label="Main">
+   <a href="#about" data-spy="about">About</a>
+   <a href="#features" data-spy="features">Features</a>
+   <a href="#contact" data-spy="contact">Contact</a>
+   <div class="mauth" id="mAuth"></div>
+  </nav>
+  <div class="auth" id="authArea"></div>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+ <!-- ============ HERO + SLIDESHOW ============ -->
+ <section class="hero" id="hero">
+  <span class="petal" style="left:3%;top:10%">🌸</span>
+  <span class="petal" style="left:44%;top:6%;animation-delay:1.2s">🌸</span>
+  <span class="petal" style="left:6%;bottom:6%;animation-delay:2s">🍓</span>
+  <div class="wrap">
+   <div class="hcopy">
+    <h1 class="tagline">Delight In Every Bite, Joy In Every Vibe</h1>
+    <p class="welcome">Welcome to <span data-brand>MOMOYO</span>!</p>
+    <p class="intro">Your favorite drink and dessert brand, now even closer to you.</p>
+    <button class="btn" type="button" id="getStarted">Get Started <span class="arr">→</span></button>
+    <p class="orig">📍 Originally from Indonesia 🇮🇩</p>
+   </div>
+   <div class="stage">
+    <span class="spark" style="left:6%;top:4%;font-size:30px">✨</span>
+    <span class="spark" style="right:4%;top:14%;font-size:30px;animation-delay:1s">💖</span>
+    <span class="spark" style="right:10%;bottom:2%;font-size:26px;animation-delay:2s">✨</span>
+    <div class="show" id="show" role="img" aria-label="Rotating photos of MOMOYO drinks and desserts">
+     <span class="cap" id="cap" aria-live="off"></span>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ============ SYSTEM FEATURES ============ -->
+ <section class="sec" id="features">
+  <div class="wrap">
+   <h2 class="reveal">System Features</h2>
+   <p class="lead reveal">Discover what MOMOYO has to offer!</p>
+   <div class="grid">
+    <div class="card reveal" style="--d:0s"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 11.5a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 7H6"/></svg></div><div><h3>Easy Ordering</h3><p>Browse the menu and add products to your cart.</p></div></div>
+    <div class="card reveal" style="--d:.08s"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></div><div><h3>Pickup &amp; Pre-Order</h3><p>Choose between store pickup or schedule ahead.</p></div></div>
+    <div class="card reveal" style="--d:.16s"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg></div><div><h3>Secure Payment</h3><p>Pay online with multiple payment options.</p></div></div>
+    <div class="card reveal" style="--d:.0s"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></div><div><h3>Manage Your Account</h3><p>Track your orders and update your profile.</p></div></div>
+    <div class="card reveal" style="--d:.08s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></div><div><h3>Get Notified</h3><p>Receive updates on your orders and promotions.</p></div></div>
+    <div class="card reveal" style="--d:.16s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6.1-8 11-8 11z"/></svg></div><div><h3>More Sweet Moments</h3><p>Enjoy exclusive deals and new treats!</p></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ============ HOW TO USE ============ -->
+ <section class="sec" id="how">
+  <div class="wrap">
+   <h2 class="reveal">How to Use <span data-brand>MOMOYO</span>?</h2>
+   <p class="lead reveal">Get started in just a few simple steps!</p>
+   <div class="steps">
+    <div class="step reveal" style="--d:0s"><span class="num">1</span><span class="em" aria-hidden="true">👤</span><div><h3>Sign Up or Log In</h3><p>Create an account or log in to your existing one.</p></div></div>
+    <span class="arrow" aria-hidden="true">›</span>
+    <div class="step reveal" style="--d:.1s"><span class="num">2</span><span class="em" aria-hidden="true">🧋</span><div><h3>Browse Menu</h3><p>Explore our delicious menu and choose your favorites.</p></div></div>
+    <span class="arrow" aria-hidden="true">›</span>
+    <div class="step reveal" style="--d:.2s"><span class="num">3</span><span class="em" aria-hidden="true">🛒</span><div><h3>Place Order</h3><p>Add items to cart, select pickup or pre-order, and complete payment.</p></div></div>
+    <span class="arrow" aria-hidden="true">›</span>
+    <div class="step reveal" style="--d:.3s"><span class="num">4</span><span class="em" aria-hidden="true">😊</span><div><h3>Enjoy <span data-brand>MOMOYO</span>!</h3><p>Receive your order and savor every bite!</p></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ============ ABOUT ============ -->
+ <section class="sec" id="about">
+  <div class="wrap">
+   <h2 class="reveal">About Us</h2>
+   <p class="lead reveal">More than just a drink, it’s a happy moment.</p>
+   <div class="about">
+    <div class="shop reveal">
+     <img src="images/momoyo_logo.jpg" data-logo alt="MOMOYO bear mascot">
+     <div class="stamp">From<br>Indonesia<br>With Love</div>
+    </div>
+    <div class="reveal" style="--d:.1s">
+     <p><span data-brand>MOMOYO</span> is a Japanese milk tea and dessert brand that brings happiness in every cup and bite. We started with a simple dream: to share delicious, high-quality drinks and desserts that make everyday moments a little sweeter.</p>
+     <p>Originally from Indonesia, MOMOYO brings authentic Japanese milk tea flavors with creative desserts made fresh daily.</p>
+     <div class="vals"><div><i>🌸</i>High Quality<br>Ingredients</div><div><i>❤️</i>Made<br>with Love</div><div><i>😊</i>Bringing<br>Happiness</div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ============ CONTACT ============ -->
+ <section class="sec" id="contact">
+  <div class="wrap">
+   <h2 class="reveal">Contact Us</h2>
+   <p class="lead reveal">We’d love to hear from you!</p>
+   <div class="cgrid">
+    <form class="panel reveal" id="cf" novalidate>
+     <h3>✉️ Send us a message</h3>
+     <div class="fld" data-f="name"><label for="cfName">Name</label><input id="cfName" name="name" maxlength="60" autocomplete="name" placeholder="Juan Dela Cruz"><span class="e"></span></div>
+     <div class="fld" data-f="email"><label for="cfEmail">Email</label><input id="cfEmail" name="email" type="email" maxlength="80" autocomplete="email" placeholder="you@example.com"><span class="e"></span></div>
+     <div class="fld" data-f="message"><label for="cfMsg">Message</label><textarea id="cfMsg" name="message" maxlength="600" rows="4" placeholder="Type your message here..."></textarea><span class="e"></span></div>
+     <button class="btn full" type="submit" style="margin-top:14px">Send Message ➤</button>
+    </form>
+    <div class="panel reveal" style="--d:.1s">
+     <h3>Get in Touch</h3>
+     <div class="info">
+      <div><i>📞</i><span data-s="phone"></span></div>
+      <div><i>✉</i><span data-s="email"></span></div>
+      <div><i>📍</i><span data-s="address"></span></div>
+      <div><i>🕙</i><span>Open Daily<br><span data-s="hours"></span></span></div>
+     </div>
+     <h3 style="margin-top:18px">Follow Us</h3>
+     <div class="soc"><a data-social="facebook" aria-label="Facebook">f</a><a data-social="instagram" aria-label="Instagram">ig</a><a data-social="tiktok" aria-label="TikTok">tt</a><a data-social="youtube" aria-label="YouTube">▶</a></div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fbrand">
+   <img src="images/momoyo_logo.jpg" data-logo alt="">
+   <span class="brand" data-brand>MOMOYO</span>
+   <span class="ftag">Delight In Every Bite, Joy In Every Vibe ♥</span>
+  </div>
+  <nav class="flinks" aria-label="Footer">
+   <a href="#about">About</a><a href="#features">Features</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="soc">
+   <a data-social="facebook" aria-label="Facebook">f</a><a data-social="instagram" aria-label="Instagram">ig</a><a data-social="tiktok" aria-label="TikTok">tt</a>
+  </div>
+ </div>
+</footer>
+<div id="toast" role="status"></div>
+
+<script src="js/store.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOMOYO · Admin Panel</title>
+<link rel="icon" href="images/momoyo_logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/admin.css">
+<script src="js/store.js"></script>
+<script src="js/auth.js"></script>
+<!-- only the admin may be here -->
+<script>if(!MomoyoAuth.valid()||MomoyoAuth.session().role!=='admin'){document.documentElement.style.display='none';location.replace('index.html');}</script>
+</head>
+<body class="adm">
+<div class="app">
+ <aside class="side" id="side" aria-label="Admin navigation">
+  <div class="logo"><img src="images/momoyo_logo.jpg" data-logo alt="MOMOYO"><b data-brand>MOMOYO</b><small>Admin Panel</small></div>
+  <nav class="nav" id="nav">
+   <button data-v="dashboard"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Dashboard</button>
+   <button data-v="orders"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Orders<span class="bdg" id="bOrders" data-n="0"></span></button>
+   <button data-v="menu"><svg viewBox="0 0 24 24"><path d="M5 7h14M7 7l1 13h8l1-13M9 7l1-3h4l1 3"/></svg>Menu Management</button>
+   <button data-v="users"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.3c2.2.7 3.5 2.6 3.5 5.7"/></svg>Users</button>
+   <button data-v="reports"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Reports</button>
+   <button data-v="notifications"><svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21a2 2 0 0 0 4 0"/></svg>Notifications<span class="bdg" id="bNotif" data-n="0"></span></button>
+   <button data-v="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M4.2 6.2l2.1 2.1M17.7 15.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 17.8l2.1-2.1M17.7 8.3l2.1-2.1"/></svg>Settings</button>
+   <hr>
+   <button id="logout"><svg viewBox="0 0 24 24"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4M16 8l4 4-4 4M20 12H9"/></svg>Log Out</button>
+  </nav>
+  <div class="cup" aria-hidden="true">🧋</div>
+ </aside>
+
+ <div class="main">
+  <header class="bar">
+   <button class="burger" id="burger" aria-label="Open menu">☰</button>
+   <div class="search" id="searchBox"><span aria-hidden="true">🔍</span><input id="gq" type="search" placeholder="Search orders, customers, menu…" aria-label="Search" autocomplete="off"><div class="sres" id="sres"></div></div>
+   <span class="sp"></span>
+   <div class="dd"><button class="bell" id="bell" aria-label="Notifications">🔔<i id="bellN" data-n="0">0</i></button><div class="pop" id="bellPop"></div></div>
+   <div class="dd"><button class="me" id="meBtn"><span class="av" id="meAv">A</span><span class="nm">Admin</span> ▾</button>
+    <div class="pop sm" id="mePop"><a class="mi" href="home.html" target="_blank" rel="noopener">View store ↗</a><button class="mi" id="meOut">Log Out</button></div></div>
+  </header>
+  <main class="content" id="view" aria-live="polite"></main>
+ </div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="js/ui.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/admin-manage.js"></script>
+<script>ADM.start();</script>
+</body>
+</html>
